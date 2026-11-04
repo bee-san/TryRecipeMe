@@ -7,6 +7,7 @@
 <h1 align="center">
   Gatsby's blog starter
 </h1>
+<p align="center"><a href="https://discord.skerritt.blog"><img alt="Discord" src="https://img.shields.io/discord/754001738184392704?logo=discord&label=Discord"></a></p>
 
 Kick off your project with this blog boilerplate. This starter ships with the main Gatsby configuration files you might need to get up and running blazing fast with the blazing fast app generator for React.
 
